@@ -6,6 +6,8 @@ The module ships two template sets, one written for Hyva (Alpine.js and Hyva vie
 
 Product page: [Custom Product Options for Magento 2 (Hyva + Luma)](https://kishansavaliya.com/magento-2-custom-options.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Replaces the `product.info.options` container template and the text, select, file and date option-type templates of `Magento_Catalog` on the product page.
@@ -155,7 +157,7 @@ The module creates no tables. A saved value of `panth_customoptions/general/enab
 ## Support
 
 - Product page: [Custom Product Options for Magento 2 (Hyva + Luma)](https://kishansavaliya.com/magento-2-custom-options.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - Bug reports: [GitHub issues](https://github.com/mage2sk/module-custom-options/issues)
 
