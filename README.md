@@ -161,6 +161,10 @@ The module creates no tables. A saved value of `panth_customoptions/general/enab
 - Email: kishansavaliyakb@gmail.com
 - Bug reports: [GitHub issues](https://github.com/mage2sk/module-custom-options/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Documentation
 
 [USER_GUIDE.md](USER_GUIDE.md) covers installation, checking that the module is active, the admin setting, the CSS custom properties, the supported option types and a troubleshooting table.
