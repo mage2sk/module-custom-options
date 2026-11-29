@@ -157,7 +157,7 @@ The module creates no tables. A saved value of `panth_customoptions/general/enab
 ## Support
 
 - Product page: [Custom Product Options for Magento 2 (Hyva + Luma)](https://kishansavaliya.com/magento-2-custom-options.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Bug reports: [GitHub issues](https://github.com/mage2sk/module-custom-options/issues)
 
