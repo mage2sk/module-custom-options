@@ -2,7 +2,7 @@
     "name": "mage2kishan/module-custom-options",
     "description": "Panth Custom Options \u2014 beautifully styled product custom options for Hyva-based Magento 2 storefronts. Replaces the default custom options rendering with a modern, accessible UI featuring styled text inputs, textareas, file upload zones, select/radio/checkbox controls, and HTML5 date pickers, all governed by CSS custom properties for easy theming. Requires Panth_Core.",
     "type": "magento2-module",
-    "version": "1.0.12",
+    "version": "1.0.13",
     "license": "MIT",
     "keywords": [
         "magento2",
@@ -29,7 +29,7 @@
         }
     ],
     "require": {
-        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0",
+        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0",
         "magento/framework": "^103.0",
         "magento/module-catalog": "^104.0",
         "magento/module-config": "^101.2",

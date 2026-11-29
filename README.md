@@ -24,7 +24,7 @@ Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed 
 | Requirement | Supported |
 |---|---|
 | Magento Open Source / Adobe Commerce | 2.4.4 to 2.4.8 (as published on the product page) |
-| PHP | 8.1, 8.2, 8.3, 8.4 (`~8.1.0\|\|~8.2.0\|\|~8.3.0\|\|~8.4.0` in composer.json) |
+| PHP | 8.1, 8.2, 8.3, 8.4, 8.5 (`~8.1.0\|\|~8.2.0\|\|~8.3.0\|\|~8.4.0\|\|~8.5.0` in composer.json) |
 | Themes | Hyva and Luma (separate template sets, see Usage) |
 
 Composer constraints on Magento packages: `magento/framework` ^103.0, `magento/module-catalog` ^104.0, `magento/module-config` ^101.2, `magento/module-store` ^101.1.
@@ -32,7 +32,7 @@ Composer constraints on Magento packages: `magento/framework` ^103.0, `magento/m
 ## Requirements
 
 - Magento Open Source or Adobe Commerce 2.4.4 to 2.4.8.
-- PHP 8.1, 8.2, 8.3 or 8.4.
+- PHP 8.1, 8.2, 8.3, 8.4 or 8.5.
 - `mage2kishan/module-core` ^1.0 (Magento module `Panth_Core`), required in composer.json and listed in the module sequence. It provides the "Panth Extensions" configuration tab and the `Panth\Core\ViewModel\ThemeConfig` view model that turns `etc/theme-config.json` into CSS variables.
 - For the Hyva template set: a Hyva theme, because those templates use `Hyva\Theme\Model\ViewModelRegistry`, `Hyva\Theme\ViewModel\ProductPrice` and `Hyva\Theme\ViewModel\CustomOption`. Hyva is not declared as a Composer dependency.
 - composer.json has no `suggest` section.
